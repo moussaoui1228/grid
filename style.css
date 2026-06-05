@@ -11,7 +11,13 @@
 .box {
     background: rgb(138, 109, 163);
     text-align: center;
-
 }
 
+.box1 {
+   /* grid-column-start: 1;
+    grid-column-end: 5;*/
+
+    /*this equevallent to */
+    grid-column: 1/5;
+}
 
