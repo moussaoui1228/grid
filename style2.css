@@ -1,0 +1,42 @@
+.container {
+    display : grid ;
+    grid-template-areas: "head head head head head  "
+                          "st st nav nav nav"
+                          "st st cont cont cont"
+                          "st st cont cont cont"
+                          "foot foot foot foot foot"
+                          ;
+
+     grid-gap: 10px;
+     grid-template-rows:repeat(5,100px);                    
+}
+
+
+
+.box {
+
+    background-color: rgb(127, 174, 212);
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+}
+
+.header {
+    grid-area: head;
+}
+
+.nav {
+    grid-area: nav;
+}
+
+.sideleft {
+    grid-area: st;
+}
+
+.footer {
+    grid-area: foot;
+}
+
+.content {
+    grid-area: cont;
+}
