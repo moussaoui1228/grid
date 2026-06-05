@@ -1,9 +1,14 @@
+
 .container {
     display : grid ;
     grid-template-columns: repeat(3,1fr);
-    
+    grid-template-rows: repeat(7,40fr);
+    grid-auto-rows: minmax(200px,auto); /*this means the min is  200px otherwise it is auto  */
 }
 .box {
     background: rgb(138, 109, 163);
     text-align: center;
+
 }
+
+
