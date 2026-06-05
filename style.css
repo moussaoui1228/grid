@@ -1,4 +1,8 @@
-
+.container {
+    display : grid ;
+    grid-template-columns: repeat(3,1fr);
+    
+}
 .box {
     background: rgb(138, 109, 163);
     text-align: center;
