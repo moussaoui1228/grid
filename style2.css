@@ -39,4 +39,10 @@
 
 .content {
     grid-area: cont;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+p {
+    background-color: rgb(2, 187, 187);
 }
